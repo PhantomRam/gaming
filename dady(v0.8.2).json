@@ -2,10 +2,10 @@
 	"name": "dady",
 	"version": "0.8.2",
 	"worldkey": 0,
-	"gem": 927,
-	"sprout": 54,
-	"coin": 17590,
-	"time": 1778307862784,
+	"gem": 1236,
+	"sprout": 66,
+	"coin": 18810,
+	"time": 1778837928902,
 	"tutorial": {
 		"plantfood": true,
 		"almanac_open": true,
@@ -20,24 +20,12 @@
 		"zengarden_intro": true
 	},
 	"date": {
-		"date": 9,
+		"date": 15,
 		"month": 5,
 		"year": 2026,
 		"plantCostumeToday": [
 			{
-				"plantID": 29,
-				"costume": 4
-			},
-			{
-				"plantID": 148,
-				"costume": 1
-			},
-			{
-				"plantID": 137,
-				"costume": 1
-			},
-			{
-				"plantID": 160,
+				"plantID": 131,
 				"costume": 0
 			},
 			{
@@ -45,21 +33,33 @@
 				"costume": 1
 			},
 			{
-				"plantID": 134,
+				"plantID": 90,
 				"costume": 0
 			},
 			{
-				"plantID": 146,
+				"plantID": 2,
+				"costume": 4
+			},
+			{
+				"plantID": 49,
 				"costume": 0
 			},
 			{
-				"plantID": 58,
-				"costume": 1
+				"plantID": 98,
+				"costume": 0
+			},
+			{
+				"plantID": 8,
+				"costume": 3
+			},
+			{
+				"plantID": 28,
+				"costume": 3
 			}
 		],
-		"hour": 14,
-		"minute": 24,
-		"second": 22
+		"hour": 17,
+		"minute": 38,
+		"second": 48
 	},
 	"zombieProps": {
 		"tutorial": {
@@ -678,7 +678,7 @@
 			"progress": 2
 		},
 		"dino_flag_veteran": {
-			"progress": 0
+			"progress": 2
 		},
 		"dino_bully": {
 			"progress": 2
@@ -879,7 +879,7 @@
 			"progress": 2
 		},
 		"foodfight_gobbler_king": {
-			"progress": 1
+			"progress": 2
 		},
 		"foodfight_turkey": {
 			"progress": 1
@@ -901,6 +901,15 @@
 		},
 		"zombossmech_beach2": {
 			"progress": 1
+		},
+		"zoybean_armor1": {
+			"progress": 2
+		},
+		"zoybean_armor2": {
+			"progress": 2
+		},
+		"zoybean_gargantuar": {
+			"progress": 2
 		}
 	},
 	"plantProps": {
@@ -1297,7 +1306,7 @@
 		"electriccurrant": {
 			"medal": false,
 			"progress": 0,
-			"tutorialLevel": 0,
+			"tutorialLevel": 1,
 			"costume": -1,
 			"costumes": [],
 			"boost": 0
@@ -1445,7 +1454,7 @@
 		},
 		"applemortar": {
 			"medal": false,
-			"progress": 0,
+			"progress": 1,
 			"tutorialLevel": 1,
 			"costume": -1,
 			"costumes": [],
@@ -1553,9 +1562,10 @@
 			"medal": false,
 			"progress": 2,
 			"tutorialLevel": 1,
-			"costume": 1,
+			"costume": 0,
 			"costumes": [
-				1
+				1,
+				0
 			],
 			"boost": 0
 		},
@@ -1667,9 +1677,10 @@
 			"medal": false,
 			"progress": 1,
 			"tutorialLevel": 1,
-			"costume": 1,
+			"costume": 2,
 			"costumes": [
-				1
+				1,
+				2
 			],
 			"boost": 0
 		},
@@ -1733,8 +1744,10 @@
 			"medal": false,
 			"progress": 2,
 			"tutorialLevel": 1,
-			"costume": -1,
-			"costumes": [],
+			"costume": 1,
+			"costumes": [
+				1
+			],
 			"boost": 0
 		},
 		"firepeashooter": {
@@ -1797,8 +1810,10 @@
 			"medal": false,
 			"progress": 2,
 			"tutorialLevel": 1,
-			"costume": -1,
-			"costumes": [],
+			"costume": 0,
+			"costumes": [
+				0
+			],
 			"boost": 0
 		},
 		"megagatling": {
@@ -1855,9 +1870,10 @@
 			"medal": false,
 			"progress": 1,
 			"tutorialLevel": 1,
-			"costume": 1,
+			"costume": 0,
 			"costumes": [
-				1
+				1,
+				0
 			],
 			"boost": 0
 		},
@@ -1896,7 +1912,7 @@
 		"shinevine": {
 			"medal": false,
 			"progress": 0,
-			"tutorialLevel": 0,
+			"tutorialLevel": 1,
 			"costume": -1,
 			"costumes": [],
 			"boost": 0
@@ -2008,8 +2024,8 @@
 		},
 		"bamboozle": {
 			"medal": false,
-			"progress": 0,
-			"tutorialLevel": 0,
+			"progress": 1,
+			"tutorialLevel": 1,
 			"costume": -1,
 			"costumes": [],
 			"boost": 0
@@ -2024,10 +2040,12 @@
 		},
 		"strawburst": {
 			"medal": false,
-			"progress": 0,
+			"progress": 2,
 			"tutorialLevel": 1,
-			"costume": -1,
-			"costumes": [],
+			"costume": 0,
+			"costumes": [
+				0
+			],
 			"boost": 0
 		},
 		"cactus": {
@@ -2174,8 +2192,10 @@
 			"medal": false,
 			"progress": 2,
 			"tutorialLevel": 1,
-			"costume": -1,
-			"costumes": [],
+			"costume": 1,
+			"costumes": [
+				1
+			],
 			"boost": 0
 		},
 		"shrinkingviolet": {
@@ -2245,7 +2265,7 @@
 		"goldbloom": {
 			"medal": false,
 			"progress": 0,
-			"tutorialLevel": 0,
+			"tutorialLevel": 1,
 			"costume": -1,
 			"costumes": [],
 			"boost": 0
@@ -2635,7 +2655,7 @@
 			"enabled": true
 		},
 		"3": {
-			"progress": 0,
+			"progress": 1,
 			"enabled": true
 		},
 		"4": {
@@ -2732,6 +2752,9 @@
 			"progress": 0
 		},
 		"19": {
+			"progress": 0
+		},
+		"20": {
 			"progress": 0
 		},
 		"22": {
@@ -2939,7 +2962,7 @@
 			"progress": 4
 		},
 		"kongfu38": {
-			"progress": 0
+			"progress": 4
 		},
 		"iceage29": {
 			"progress": 4
@@ -2963,7 +2986,7 @@
 			"progress": 0
 		},
 		"future31": {
-			"progress": 0
+			"progress": 4
 		},
 		"dino19": {
 			"progress": 4
@@ -2975,7 +2998,7 @@
 			"progress": 4
 		},
 		"lostcity37": {
-			"progress": 1
+			"progress": 4
 		},
 		"modern14": {
 			"progress": 0
@@ -3113,10 +3136,10 @@
 			"progress": 4
 		},
 		"kongfu37": {
-			"progress": 1
+			"progress": 4
 		},
 		"kongfu39": {
-			"progress": 0
+			"progress": 2
 		},
 		"kongfu40": {
 			"progress": 0
@@ -3416,10 +3439,10 @@
 			"progress": 1
 		},
 		"electriccurrant0": {
-			"progress": 1
+			"progress": 4
 		},
 		"electriccurrant1": {
-			"progress": 0
+			"progress": 1
 		},
 		"cowboy_dangerroom": {
 			"progress": 4
@@ -3695,13 +3718,13 @@
 			"progress": 4
 		},
 		"dino33": {
-			"progress": 1
+			"progress": 4
 		},
 		"dino34": {
-			"progress": 0
+			"progress": 4
 		},
 		"dino35": {
-			"progress": 0
+			"progress": 1
 		},
 		"dino36": {
 			"progress": 0
@@ -3929,16 +3952,16 @@
 			"progress": 4
 		},
 		"future29": {
-			"progress": 1
+			"progress": 4
 		},
 		"future30": {
-			"progress": 0
+			"progress": 4
 		},
 		"future32": {
-			"progress": 0
+			"progress": 4
 		},
 		"future33": {
-			"progress": 0
+			"progress": 1
 		},
 		"future34": {
 			"progress": 0
@@ -3962,7 +3985,7 @@
 			"progress": 4
 		},
 		"future_dangerroom2": {
-			"progress": 0
+			"progress": 4
 		},
 		"future_dangerroom_sunbomb": {
 			"progress": 0
@@ -4118,10 +4141,10 @@
 			"progress": 4
 		},
 		"bloominghearts0": {
-			"progress": 1
+			"progress": 4
 		},
 		"bloominghearts1": {
-			"progress": 0
+			"progress": 2
 		},
 		"eighties_dangerroom": {
 			"progress": 4
@@ -4586,7 +4609,7 @@
 			"progress": 4
 		},
 		"strawburst7": {
-			"progress": 2
+			"progress": 4
 		},
 		"bloominghearts2": {
 			"progress": 0
@@ -4703,10 +4726,10 @@
 			"progress": 4
 		},
 		"lostcity38": {
-			"progress": 0
+			"progress": 4
 		},
 		"lostcity39": {
-			"progress": 0
+			"progress": 1
 		},
 		"lostcity40": {
 			"progress": 0
@@ -4718,10 +4741,10 @@
 			"progress": 0
 		},
 		"enlighten0": {
-			"progress": 0
+			"progress": 4
 		},
 		"enlighten1": {
-			"progress": 0
+			"progress": 4
 		},
 		"aloe0": {
 			"progress": 4
@@ -4736,7 +4759,7 @@
 			"progress": 0
 		},
 		"enlighten2": {
-			"progress": 0
+			"progress": 1
 		},
 		"enlighten3": {
 			"progress": 0
@@ -4917,10 +4940,10 @@
 				"ID": 45,
 				"inZen": 0,
 				"pos": 0,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7006.461731813861,
+				"waterCD": 8677.659835957726,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -4928,65 +4951,65 @@
 				"ID": 158,
 				"inZen": 0,
 				"pos": 1,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9694.403887585288,
+				"waterCD": 7030.8616309137105,
+				"waterLeftTime": -1,
+				"requirement": 2
+			},
+			{
+				"ID": 21,
+				"inZen": 0,
+				"pos": 2,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
+				"stuck": false,
+				"waterCD": 7411.625664307451,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
 			{
 				"ID": 21,
 				"inZen": 0,
-				"pos": 2,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
-				"stuck": false,
-				"waterCD": 8560.868360918479,
-				"waterLeftTime": -1,
-				"requirement": 2
-			},
-			{
-				"ID": 21,
-				"inZen": 0,
 				"pos": 3,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9266.82149736429,
+				"waterCD": 8276.753943943113,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 51,
 				"inZen": 0,
 				"pos": 4,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7983.875896481852,
+				"waterCD": 7067.680453817233,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 157,
 				"inZen": 0,
 				"pos": 5,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7704.685909296817,
+				"waterCD": 9422.05448490957,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 158,
 				"inZen": 0,
 				"pos": 6,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7246.053409047486,
+				"waterCD": 9883.107300024152,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -4994,32 +5017,32 @@
 				"ID": 74,
 				"inZen": 0,
 				"pos": 7,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8923.491582337549,
+				"waterCD": 8734.611135554556,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 37,
 				"inZen": 0,
 				"pos": 15,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9050.836527857335,
+				"waterCD": 9271.285803316054,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 57,
 				"inZen": 0,
 				"pos": 14,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7897.630173336219,
+				"waterCD": 8357.088350623788,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5027,21 +5050,21 @@
 				"ID": 87,
 				"inZen": 0,
 				"pos": 13,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8453.550259726835,
+				"waterCD": 7432.7448515064125,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 57,
 				"inZen": 0,
 				"pos": 12,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9690.531664960841,
+				"waterCD": 9737.882237309195,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5049,10 +5072,10 @@
 				"ID": 51,
 				"inZen": 0,
 				"pos": 11,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9871.426585578813,
+				"waterCD": 8822.302701652958,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5060,10 +5083,10 @@
 				"ID": 86,
 				"inZen": 0,
 				"pos": 10,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9554.79114178753,
+				"waterCD": 8400.251299051977,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5071,10 +5094,10 @@
 				"ID": 87,
 				"inZen": 0,
 				"pos": 9,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9743.325324123769,
+				"waterCD": 8729.911996164785,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5082,10 +5105,10 @@
 				"ID": 51,
 				"inZen": 0,
 				"pos": 8,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9899.990047404059,
+				"waterCD": 7785.830982676287,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5093,10 +5116,10 @@
 				"ID": 63,
 				"inZen": 0,
 				"pos": 16,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7626.622746936194,
+				"waterCD": 9906.85450579277,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5104,32 +5127,32 @@
 				"ID": 87,
 				"inZen": 0,
 				"pos": 17,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9408.119087800576,
+				"waterCD": 8651.795407946553,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 32,
 				"inZen": 0,
 				"pos": 18,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7804.543120966735,
+				"waterCD": 8379.994305110558,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 97,
 				"inZen": 0,
 				"pos": 19,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8670.514173716774,
+				"waterCD": 8342.60731945569,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5137,10 +5160,10 @@
 				"ID": 159,
 				"inZen": 0,
 				"pos": 20,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7310.620236094353,
+				"waterCD": 8584.163950262098,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5148,10 +5171,10 @@
 				"ID": 158,
 				"inZen": 0,
 				"pos": 21,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8999.100166471333,
+				"waterCD": 8918.627617124726,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5159,21 +5182,21 @@
 				"ID": 166,
 				"inZen": 0,
 				"pos": 22,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8304.819876634836,
+				"waterCD": 8165.580637245206,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 146,
 				"inZen": 0,
 				"pos": 23,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7635.668663295613,
+				"waterCD": 7147.78019420682,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5181,10 +5204,10 @@
 				"ID": 159,
 				"inZen": 0,
 				"pos": 31,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7460.666834378978,
+				"waterCD": 7098.351097200989,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5192,10 +5215,10 @@
 				"ID": 74,
 				"inZen": 0,
 				"pos": 30,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7636.212113574535,
+				"waterCD": 7934.598216965496,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5203,21 +5226,21 @@
 				"ID": 110,
 				"inZen": 0,
 				"pos": 29,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9381.171774555514,
+				"waterCD": 9779.519203864847,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 146,
 				"inZen": 0,
 				"pos": 28,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7376.549056786339,
+				"waterCD": 7948.615998950899,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5225,32 +5248,32 @@
 				"ID": 74,
 				"inZen": 0,
 				"pos": 27,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7639.369152664955,
+				"waterCD": 8901.458930288525,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 159,
 				"inZen": 0,
 				"pos": 26,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9741.55374168776,
+				"waterCD": 8822.534401800911,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 146,
 				"inZen": 0,
 				"pos": 25,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9119.249258508384,
+				"waterCD": 9196.97240257165,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5258,21 +5281,21 @@
 				"ID": 76,
 				"inZen": 0,
 				"pos": 24,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8922.449410790286,
+				"waterCD": 8888.38392188171,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 76,
 				"inZen": 0,
 				"pos": 32,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7708.536899655614,
+				"waterCD": 7941.612843556479,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5280,10 +5303,10 @@
 				"ID": 76,
 				"inZen": 0,
 				"pos": 33,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9122.038507919056,
+				"waterCD": 7074.149715453251,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5291,65 +5314,65 @@
 				"ID": 166,
 				"inZen": 0,
 				"pos": 34,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9584.161678123433,
+				"waterCD": 9564.921779929575,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 115,
 				"inZen": 0,
 				"pos": 36,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8916.822442247156,
+				"waterCD": 8409.455575467015,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 63,
 				"inZen": 0,
 				"pos": 37,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8797.159486850082,
+				"waterCD": 9231.644646288893,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 88,
 				"inZen": 0,
 				"pos": 39,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8638.84022985419,
+				"waterCD": 8087.489950647557,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 166,
 				"inZen": 0,
 				"pos": 38,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8619.680486237892,
+				"waterCD": 9526.492645391081,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 115,
 				"inZen": 0,
 				"pos": 47,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9355.462292486007,
+				"waterCD": 9616.53477291689,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5357,10 +5380,10 @@
 				"ID": 63,
 				"inZen": 0,
 				"pos": 46,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8779.321241556596,
+				"waterCD": 8554.113406150993,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5368,32 +5391,32 @@
 				"ID": 37,
 				"inZen": 0,
 				"pos": 44,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9223.300455771307,
+				"waterCD": 9705.775860433167,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 37,
 				"inZen": 0,
 				"pos": 43,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7614.977832441145,
+				"waterCD": 8457.54476257852,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 61,
 				"inZen": 0,
 				"pos": 42,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8529.581114295524,
+				"waterCD": 8031.053694306904,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5401,10 +5424,10 @@
 				"ID": 21,
 				"inZen": 0,
 				"pos": 41,
-				"grownTime": 259220371,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7231.849360062665,
+				"waterCD": 7207.155061415689,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5412,10 +5435,10 @@
 				"ID": 62,
 				"inZen": 0,
 				"pos": 40,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324038156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 9327.964449703812,
+				"waterCD": 8836.443245404173,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5423,23 +5446,23 @@
 				"ID": 157,
 				"inZen": 0,
 				"pos": 45,
-				"grownTime": 237620371,
-				"oldTime": 1777850352218,
+				"grownTime": 302438156,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 8467.804434222282,
+				"waterCD": 8436.345021625319,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 10,
 				"inZen": 0,
 				"pos": 35,
-				"grownTime": 259222470,
-				"oldTime": 1777850352218,
+				"grownTime": 324036071,
+				"oldTime": 1778573398342,
 				"stuck": false,
-				"waterCD": 7855.645669639942,
+				"waterCD": 8304.203199344161,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			}
 		],
 		"plantsInMushroom": [
@@ -5447,65 +5470,65 @@
 				"ID": 29,
 				"inZen": 1,
 				"pos": 11,
-				"grownTime": 561612336,
-				"oldTime": 1777850354622,
+				"grownTime": 626408882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 7442.121430145532,
+				"waterCD": 9342.343286433974,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 22,
 				"inZen": 1,
 				"pos": 4,
-				"grownTime": 561612336,
-				"oldTime": 1777850354622,
+				"grownTime": 626408882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9268.72154024092,
+				"waterCD": 8681.230768141166,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 78,
 				"inZen": 1,
 				"pos": 9,
-				"grownTime": 561612336,
-				"oldTime": 1777850354622,
+				"grownTime": 626408882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9755.17284516386,
+				"waterCD": 8329.825935399796,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 58,
 				"inZen": 1,
 				"pos": 8,
-				"grownTime": 496810236,
-				"oldTime": 1777850354622,
+				"grownTime": 561610984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9489.622743684176,
+				"waterCD": 7695.901783520569,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 83,
 				"inZen": 1,
 				"pos": 6,
-				"grownTime": 540010236,
-				"oldTime": 1777850354622,
+				"grownTime": 604810984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9330.240263903353,
+				"waterCD": 7909.538687381382,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 8,
 				"inZen": 1,
 				"pos": 7,
-				"grownTime": 475212336,
-				"oldTime": 1777850354622,
+				"grownTime": 540010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9485.346098254142,
+				"waterCD": 7993.588877533431,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5513,10 +5536,10 @@
 				"ID": 4,
 				"inZen": 1,
 				"pos": 12,
-				"grownTime": 475212336,
-				"oldTime": 1777850354622,
+				"grownTime": 540010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9115.733519963811,
+				"waterCD": 7681.050831746794,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5524,10 +5547,10 @@
 				"ID": 158,
 				"inZen": 1,
 				"pos": 14,
-				"grownTime": 475212336,
-				"oldTime": 1777850354622,
+				"grownTime": 540010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 7447.514926566225,
+				"waterCD": 9177.777794409838,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5535,10 +5558,10 @@
 				"ID": 36,
 				"inZen": 1,
 				"pos": 13,
-				"grownTime": 453612336,
-				"oldTime": 1777850354622,
+				"grownTime": 518410984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 8210.870696034166,
+				"waterCD": 7005.390279759815,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5546,32 +5569,32 @@
 				"ID": 158,
 				"inZen": 1,
 				"pos": 3,
-				"grownTime": 475210236,
-				"oldTime": 1777850354622,
+				"grownTime": 540010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 8535.37920869299,
+				"waterCD": 9224.583453067115,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 8,
 				"inZen": 1,
 				"pos": 1,
-				"grownTime": 453610236,
-				"oldTime": 1777850354622,
+				"grownTime": 518410984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 8328.487889731357,
+				"waterCD": 9219.115715606446,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 36,
 				"inZen": 1,
 				"pos": 5,
-				"grownTime": 475210236,
-				"oldTime": 1777850354622,
+				"grownTime": 540008882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9105.28244354802,
+				"waterCD": 7250.226536738112,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5579,10 +5602,10 @@
 				"ID": 22,
 				"inZen": 1,
 				"pos": 10,
-				"grownTime": 475212336,
-				"oldTime": 1777850354622,
+				"grownTime": 540010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 7563.293313519709,
+				"waterCD": 9134.152761379744,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5590,10 +5613,10 @@
 				"ID": 115,
 				"inZen": 1,
 				"pos": 2,
-				"grownTime": 388812336,
-				"oldTime": 1777850354622,
+				"grownTime": 453610984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9211.542749543756,
+				"waterCD": 7915.898631962073,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5601,10 +5624,10 @@
 				"ID": 173,
 				"inZen": 1,
 				"pos": 16,
-				"grownTime": 388810236,
-				"oldTime": 1777850354622,
+				"grownTime": 453608882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9667.358632306108,
+				"waterCD": 8012.395858756392,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5612,10 +5635,10 @@
 				"ID": 173,
 				"inZen": 1,
 				"pos": 15,
-				"grownTime": 388812336,
-				"oldTime": 1777850354622,
+				"grownTime": 453610984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 8654.801645348502,
+				"waterCD": 7563.682128801095,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5623,10 +5646,10 @@
 				"ID": 45,
 				"inZen": 1,
 				"pos": 0,
-				"grownTime": 388812336,
-				"oldTime": 1777850354622,
+				"grownTime": 453610984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 7283.956757661618,
+				"waterCD": 9165.456057726966,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5634,10 +5657,10 @@
 				"ID": 141,
 				"inZen": 1,
 				"pos": 23,
-				"grownTime": 172885355,
-				"oldTime": 1777850354622,
+				"grownTime": 237701909,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 7835.8432509804925,
+				"waterCD": 9276.39350936099,
 				"waterLeftTime": 0,
 				"requirement": 3
 			},
@@ -5645,10 +5668,10 @@
 				"ID": 47,
 				"inZen": 1,
 				"pos": 19,
-				"grownTime": 151212336,
-				"oldTime": 1777850354622,
+				"grownTime": 216010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9282.256450697976,
+				"waterCD": 9838.236201324253,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -5656,21 +5679,21 @@
 				"ID": 24,
 				"inZen": 1,
 				"pos": 20,
-				"grownTime": 151210236,
-				"oldTime": 1777850354622,
+				"grownTime": 216010984,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9626.180843039627,
+				"waterCD": 9500.268784117612,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 36,
 				"inZen": 1,
 				"pos": 18,
-				"grownTime": 129610236,
-				"oldTime": 1777850354622,
+				"grownTime": 194408882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 8996.40603347094,
+				"waterCD": 8782.997810299696,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5678,21 +5701,21 @@
 				"ID": 47,
 				"inZen": 1,
 				"pos": 21,
-				"grownTime": 108012336,
-				"oldTime": 1777850354622,
+				"grownTime": 172808882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 7493.738876530791,
+				"waterCD": 8750.813589034597,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 76,
 				"inZen": 1,
 				"pos": 17,
-				"grownTime": 86410236,
-				"oldTime": 1777850354622,
+				"grownTime": 151208882,
+				"oldTime": 1778573398866,
 				"stuck": false,
-				"waterCD": 9034.44663874441,
+				"waterCD": 8911.702058926969,
 				"waterLeftTime": -1,
 				"requirement": 2
 			}
@@ -5702,10 +5725,10 @@
 				"ID": 29,
 				"inZen": 2,
 				"pos": 11,
-				"grownTime": 475201697,
-				"oldTime": 1777850351589,
+				"grownTime": 540101736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 8242.268063414493,
+				"waterCD": 7754.191965139336,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5713,10 +5736,10 @@
 				"ID": 58,
 				"inZen": 2,
 				"pos": 12,
-				"grownTime": 475201697,
-				"oldTime": 1777850351589,
+				"grownTime": 540101736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 7221.244695883233,
+				"waterCD": 8330.673974649639,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5724,10 +5747,10 @@
 				"ID": 114,
 				"inZen": 2,
 				"pos": 8,
-				"grownTime": 259277747,
-				"oldTime": 1777850351589,
+				"grownTime": 324195772,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 9202.805352398806,
+				"waterCD": 7797.636510282326,
 				"waterLeftTime": 0,
 				"requirement": 3
 			},
@@ -5735,10 +5758,10 @@
 				"ID": 86,
 				"inZen": 2,
 				"pos": 13,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 7025.662449398241,
+				"waterCD": 8356.22456753132,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5746,54 +5769,54 @@
 				"ID": 46,
 				"inZen": 2,
 				"pos": 7,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259303833,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 9009.47260481021,
+				"waterCD": 7949.076140456821,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 86,
 				"inZen": 2,
 				"pos": 0,
-				"grownTime": 194403796,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 9780.313148053454,
+				"waterCD": 7067.859755982236,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 58,
 				"inZen": 2,
 				"pos": 4,
-				"grownTime": 194403796,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 7780.30882266647,
+				"waterCD": 8932.137369293423,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 78,
 				"inZen": 2,
 				"pos": 5,
-				"grownTime": 194403796,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 7102.342239551871,
+				"waterCD": 8340.928701730374,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 29,
 				"inZen": 2,
 				"pos": 2,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 9737.184748276099,
+				"waterCD": 8828.571518282437,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5801,21 +5824,21 @@
 				"ID": 47,
 				"inZen": 2,
 				"pos": 9,
-				"grownTime": 194403796,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 9525.544238166873,
+				"waterCD": 9924.114167882468,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 62,
 				"inZen": 2,
 				"pos": 6,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 8264.343086999532,
+				"waterCD": 9372.79045709674,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5823,10 +5846,10 @@
 				"ID": 46,
 				"inZen": 2,
 				"pos": 3,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 9536.03497950569,
+				"waterCD": 8814.4300032816,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -5834,21 +5857,21 @@
 				"ID": 173,
 				"inZen": 2,
 				"pos": 1,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259303833,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 8059.525135610345,
+				"waterCD": 8639.38387932494,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 44,
 				"inZen": 2,
 				"pos": 10,
-				"grownTime": 194401697,
-				"oldTime": 1777850351589,
+				"grownTime": 259301736,
+				"oldTime": 1778573497682,
 				"stuck": false,
-				"waterCD": 8041.006143785017,
+				"waterCD": 9068.075956911827,
 				"waterLeftTime": -1,
 				"requirement": 2
 			}
@@ -6123,43 +6146,43 @@
 				"ID": 110,
 				"inZen": 3,
 				"pos": 0,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7780.918650291067,
+				"waterCD": 7042.687201027908,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 110,
 				"inZen": 3,
 				"pos": 1,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8706.45213528472,
+				"waterCD": 7985.466592653826,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 22,
 				"inZen": 3,
 				"pos": 9,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8111.523957615159,
+				"waterCD": 7070.395105875661,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 62,
 				"inZen": 3,
 				"pos": 8,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8989.53222494787,
+				"waterCD": 9715.116388689008,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6167,43 +6190,43 @@
 				"ID": 157,
 				"inZen": 3,
 				"pos": 2,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8365.923514669255,
+				"waterCD": 9009.440780773857,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 45,
 				"inZen": 3,
 				"pos": 3,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7480.9604349407455,
+				"waterCD": 9085.868329994735,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 136,
 				"inZen": 3,
 				"pos": 4,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7508.3796256990545,
+				"waterCD": 9204.966742026805,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 8,
 				"inZen": 3,
 				"pos": 12,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8176.14387777089,
+				"waterCD": 9369.713871170423,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6211,54 +6234,54 @@
 				"ID": 57,
 				"inZen": 3,
 				"pos": 11,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9420.270140249968,
+				"waterCD": 9541.99666446235,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 127,
 				"inZen": 3,
 				"pos": 10,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9992.626682469345,
+				"waterCD": 9267.353329570331,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 120,
 				"inZen": 3,
 				"pos": 18,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7019.796364378959,
+				"waterCD": 7639.773491250088,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 34,
 				"inZen": 3,
 				"pos": 20,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7723.403151273427,
+				"waterCD": 8385.269811843495,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 34,
 				"inZen": 3,
 				"pos": 21,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8203.051720063326,
+				"waterCD": 7264.987200890464,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6266,21 +6289,21 @@
 				"ID": 34,
 				"inZen": 3,
 				"pos": 13,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9258.074486999212,
+				"waterCD": 7955.8687818885965,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 11,
 				"inZen": 3,
 				"pos": 5,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9582.50088705622,
+				"waterCD": 9055.242074496266,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6288,43 +6311,43 @@
 				"ID": 43,
 				"inZen": 3,
 				"pos": 6,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8054.443973609347,
+				"waterCD": 9219.772167207439,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 11,
 				"inZen": 3,
 				"pos": 14,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7350.596813314587,
+				"waterCD": 8836.775834678707,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 107,
 				"inZen": 3,
 				"pos": 7,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9106.967658651667,
+				"waterCD": 9120.621326757802,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 171,
 				"inZen": 3,
 				"pos": 15,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8032.371154102032,
+				"waterCD": 7134.173328207867,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6332,21 +6355,21 @@
 				"ID": 21,
 				"inZen": 3,
 				"pos": 23,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9397.01211908993,
+				"waterCD": 7365.235541924808,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 41,
 				"inZen": 3,
 				"pos": 22,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7362.077907956799,
+				"waterCD": 7124.208161118171,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6354,10 +6377,10 @@
 				"ID": 30,
 				"inZen": 3,
 				"pos": 31,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7380.835813396028,
+				"waterCD": 8404.824002372188,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6365,32 +6388,32 @@
 				"ID": 44,
 				"inZen": 3,
 				"pos": 30,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9810.192196381791,
+				"waterCD": 7625.964349398323,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 141,
 				"inZen": 3,
 				"pos": 29,
-				"grownTime": 172886455,
-				"oldTime": 1777850352506,
+				"grownTime": 237707518,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9651.425630185127,
+				"waterCD": 8226.891200203196,
 				"waterLeftTime": 0,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 120,
 				"inZen": 3,
 				"pos": 28,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9827.132784687248,
+				"waterCD": 8789.122926808128,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6398,21 +6421,21 @@
 				"ID": 44,
 				"inZen": 3,
 				"pos": 27,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9895.931896414146,
+				"waterCD": 9088.07934329271,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 136,
 				"inZen": 3,
 				"pos": 26,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7762.76928299321,
+				"waterCD": 8219.929312409098,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6420,21 +6443,21 @@
 				"ID": 61,
 				"inZen": 3,
 				"pos": 25,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9387.968703564797,
+				"waterCD": 9194.82043560627,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 10,
 				"inZen": 3,
 				"pos": 24,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7203.41498263282,
+				"waterCD": 8111.09666094972,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6442,21 +6465,21 @@
 				"ID": 41,
 				"inZen": 3,
 				"pos": 16,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9377.366862049075,
+				"waterCD": 9497.800809526896,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 120,
 				"inZen": 3,
 				"pos": 17,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7443.485003353602,
+				"waterCD": 8173.002369022697,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6464,43 +6487,43 @@
 				"ID": 11,
 				"inZen": 3,
 				"pos": 33,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9750.465450360638,
+				"waterCD": 9955.47820877065,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 10,
 				"inZen": 3,
 				"pos": 32,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8887.027674368594,
+				"waterCD": 7725.906565411397,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 127,
 				"inZen": 3,
 				"pos": 34,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9163.734993348971,
+				"waterCD": 9668.298689969904,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 41,
 				"inZen": 3,
 				"pos": 35,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9937.143656474715,
+				"waterCD": 8786.285516314123,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6508,21 +6531,21 @@
 				"ID": 88,
 				"inZen": 3,
 				"pos": 36,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9143.802215728048,
+				"waterCD": 9131.457511911545,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 142,
 				"inZen": 3,
 				"pos": 37,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7929.267332428414,
+				"waterCD": 7976.795562929226,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6530,21 +6553,21 @@
 				"ID": 127,
 				"inZen": 3,
 				"pos": 39,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8742.20181096689,
+				"waterCD": 9606.817595768696,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 53,
 				"inZen": 3,
 				"pos": 38,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9231.728467186857,
+				"waterCD": 8522.019793666255,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6552,21 +6575,21 @@
 				"ID": 80,
 				"inZen": 3,
 				"pos": 44,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 9661.077655377208,
+				"waterCD": 9401.231709604697,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 142,
 				"inZen": 3,
 				"pos": 43,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8433.861158982005,
+				"waterCD": 9309.368390441496,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6574,10 +6597,10 @@
 				"ID": 46,
 				"inZen": 3,
 				"pos": 41,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7420.4013783097935,
+				"waterCD": 7999.480053420519,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6585,43 +6608,43 @@
 				"ID": 2,
 				"inZen": 3,
 				"pos": 40,
-				"grownTime": 172814901,
-				"oldTime": 1777850352506,
+				"grownTime": 237617095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7152.885097783163,
+				"waterCD": 8112.038356972089,
 				"waterLeftTime": -1,
-				"requirement": 2
+				"requirement": 3
 			},
 			{
 				"ID": 61,
 				"inZen": 3,
 				"pos": 45,
-				"grownTime": 172817003,
-				"oldTime": 1777850352506,
+				"grownTime": 237614994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7658.94443610414,
+				"waterCD": 7538.69548117334,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 142,
 				"inZen": 3,
 				"pos": 46,
-				"grownTime": 151217003,
-				"oldTime": 1777850352506,
+				"grownTime": 216014994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8021.072986551404,
+				"waterCD": 9743.241612070768,
 				"waterLeftTime": -1,
-				"requirement": 3
+				"requirement": 2
 			},
 			{
 				"ID": 43,
 				"inZen": 3,
 				"pos": 47,
-				"grownTime": 151214901,
-				"oldTime": 1777850352506,
+				"grownTime": 216014994,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 7126.736572152969,
+				"waterCD": 9058.896178998091,
 				"waterLeftTime": -1,
 				"requirement": 2
 			},
@@ -6629,10 +6652,10 @@
 				"ID": 53,
 				"inZen": 3,
 				"pos": 19,
-				"grownTime": 151217003,
-				"oldTime": 1777850352506,
+				"grownTime": 216017095,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8190.406351679174,
+				"waterCD": 8949.968428307462,
 				"waterLeftTime": -1,
 				"requirement": 3
 			},
@@ -6640,10 +6663,10 @@
 				"ID": 141,
 				"inZen": 3,
 				"pos": 42,
-				"grownTime": 172886455,
-				"oldTime": 1777850352506,
+				"grownTime": 237705428,
+				"oldTime": 1778573398630,
 				"stuck": false,
-				"waterCD": 8603.363339567932,
+				"waterCD": 7297.422390351819,
 				"waterLeftTime": 0,
 				"requirement": 2
 			}
@@ -6849,14 +6872,14 @@
 		}
 	],
 	"memoryPlantChoose": [
-		"seashooter",
 		"primalsunflower",
 		"solarsage",
-		"lavaguava",
-		"guacodile",
-		"torchwood",
-		"lilypad",
-		"blover"
+		"banana",
+		"goldleaf",
+		"glaciershroom",
+		"blover",
+		"doomshroom",
+		"coldsnapdragon"
 	],
 	"difficulty": 3,
 	"worldProps": {
@@ -6948,7 +6971,7 @@
 		"3": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -8747.482,
+			"wmx": -8133.279793347786,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -6971,7 +6994,7 @@
 		"4": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -5830.526000127392,
+			"wmx": -5821.912,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -6994,7 +7017,7 @@
 		"5": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -6617.367102865626,
+			"wmx": -6245.0258313276945,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7017,7 +7040,7 @@
 		"6": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -10872.399,
+			"wmx": -10459.159758075308,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7040,7 +7063,7 @@
 		"7": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -9406.923381000253,
+			"wmx": -8038.905424196497,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7063,7 +7086,7 @@
 		"8": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -12495.361088366746,
+			"wmx": -13053.321367772553,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7109,7 +7132,7 @@
 		"10": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -3057.8214178979947,
+			"wmx": -5009.215173730633,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7132,7 +7155,7 @@
 		"11": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -11266.088578304036,
+			"wmx": -8275.43510188007,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7185,7 +7208,7 @@
 		"13": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -12983.48092458786,
+			"wmx": -12395.437153650058,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7254,7 +7277,7 @@
 		"16": {
 			"unlocked": false,
 			"viewed": false,
-			"wmx": -595.0927281567789,
+			"wmx": -322.84851054901065,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7277,7 +7300,7 @@
 		"17": {
 			"unlocked": false,
 			"viewed": false,
-			"wmx": -415.2193777639641,
+			"wmx": 380.969,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7300,7 +7323,7 @@
 		"18": {
 			"unlocked": false,
 			"viewed": false,
-			"wmx": -2602.7471201585013,
+			"wmx": -2505.0449719309827,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7346,7 +7369,7 @@
 		"20": {
 			"unlocked": false,
 			"viewed": false,
-			"wmx": -1933.3650203712698,
+			"wmx": -2196.592746405885,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7369,7 +7392,7 @@
 		"21": {
 			"unlocked": false,
 			"viewed": false,
-			"wmx": -2133.473,
+			"wmx": 59.303,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7392,7 +7415,7 @@
 		"22": {
 			"unlocked": false,
 			"viewed": false,
-			"wmx": -526.03093585024,
+			"wmx": -669.249819533579,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7484,7 +7507,7 @@
 		"26": {
 			"unlocked": true,
 			"viewed": true,
-			"wmx": -3513.3996522079374,
+			"wmx": -953.9567022321147,
 			"endlessProps": {
 				"level": 1,
 				"obtainedPlants": [],
@@ -7527,8 +7550,8 @@
 				"level": 1
 			}
 		},
-		"currentWM": 26,
-		"worldChooserPos": 11
+		"currentWM": 21,
+		"worldChooserPos": 7
 	},
 	"egyptWMX": 0,
 	"pirateWMX": 0,
